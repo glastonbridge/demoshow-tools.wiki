@@ -4,6 +4,6 @@ Public editing is enabled, please add your own tips and advice. Edit others' con
 
 [[Setting up OBS]]
 
-[Setting up VLC]
+[[Setting up VLC]]
 
-[Presenting]
+[[Presenting]]
