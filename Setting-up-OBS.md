@@ -14,4 +14,4 @@ Because it is easy to make mistakes enabling and disabling audio streams, it’s
 
 # Winamp
 
-Have some music on standby
+Have some music on standby. Scene music is best, of course!
