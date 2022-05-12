@@ -1,5 +1,7 @@
 ![image](https://user-images.githubusercontent.com/176313/168128199-5d130c55-a83e-46e4-a5c7-7f02490a0bb5.png)
 
+I find it easiest to start streaming a few minutes before the show starts. It gives people a chance to arrive, and means you can do a sound check etc.
+
 Say hi, greet the stream. You're among friends, don't worry :)
 
 Have a list of maybe 3 interesting demoscene things to talk about, on a post-it by your webcam. If you go blank, just check the list. If you run out of things to talk about, watch demos!
