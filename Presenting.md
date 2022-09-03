@@ -1,6 +1,6 @@
 ![image](https://user-images.githubusercontent.com/176313/168128199-5d130c55-a83e-46e4-a5c7-7f02490a0bb5.png)
 
-### Remember to update the Stream Information to say who you are, and what kind of show it's going to be, before you go live!
+### ⚠️ Remember to update the Stream Information to say who you are, and what kind of show it's going to be, before you go live!
 
 I find it easiest to start streaming a few minutes before the show starts. It gives people a chance to arrive, and means you can do a sound check etc.
 
